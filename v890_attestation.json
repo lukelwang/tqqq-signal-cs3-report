@@ -1,16 +1,16 @@
 {
-  "attestation_sha256": "efce726b853905958077d3b8df7abf735b75cf118bec04b5093f8b10c5ccb498",
+  "attestation_sha256": "8f72b20b6aeb42730d064f33450712c7242e7adae32111a7c6bebcd0987c3157",
   "cadence": "morning",
   "daily_bundle_sha256": "d2904042f3fda0e8a250900635dcc3627588031b0113bb6ad45ec9e439c56586",
   "decision_date": "2026-12-07",
-  "encrypted_html_sha256": "4dfe87bd65f64e603ec78b232b6301f6324687771d1470e5c3de5e69115a12bf",
+  "encrypted_html_sha256": "553953ddb1c88af4116918b9463615b50d995ce0bd9034d57b65f8df880e5799",
   "model_version": "cs3-1.0.0",
-  "morning_attestation_sha256": "b7312775011a0e3ca3066d769aa090428d049dd037dce77bcb11228dfabf91b1",
-  "morning_product_sha256": "f8d708ba167360125ba9f4a4088e750ad6a317d4bb6d729664dfda5330c0741a",
-  "report_source_sha256": "c3e156f4174ebeab5e8d384f83baac32e6e4b3b1273e29c8c532e33b1e4945a3",
+  "morning_attestation_sha256": "2f59bbd77a15f8ebd18de784f3e03f17c8280ed3d30a43860ef15d0b67eeb9a0",
+  "morning_product_sha256": "89e46a46b0c5fc1bd483e8403bf4197b9e212838f3bed517d53f0a66a8660117",
+  "report_source_sha256": "bda11c6b3fa1bb83a365369dffd0c760833a3ff0aeb4e13fd0a18ce27cb9aa4c",
   "schema": "tqqq-signal-v890-hosted-attestation-v1",
   "session_date": "2026-12-08",
-  "source_html_sha256": "48584dc3de3210da2fcad606ff21fe6b118e51f1352e3f706d9e9151df6d9fed",
-  "source_sha256": "0ecbb1d6732520eac554952b3d0e2f55bea69095d6316828a00eafc4505f8722",
+  "source_html_sha256": "7178bccb0cd2ee040536da4c7065b60f5fd777c19b05ead8338ce5f6bbd889b0",
+  "source_sha256": "90eb0a8cc817a9f2aeb490ae78a30fb1c839e084d0085bbd460554fc53b85857",
   "staticrypt_config_sha256": "b238c5d43a9b48aa766ecc99b505a26243b89f9d4587719d05d6b35e3077e2cc"
 }
